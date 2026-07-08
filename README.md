@@ -12,5 +12,3 @@ const surface = await agent.generate({
 ```
 
 Model provider is selected from the environment: `GEMINI_API_KEY` / `GOOGLE_API_KEY` (Gemini), else Anthropic credentials, else it returns `null`. Depends on [`@manyshape/sdk`](https://github.com/Them-labs/manyshape-sdk) for the gate primitives.
-
-Part of [Manyshape](https://github.com/Them-labs/manyshape). License: [MIT](LICENSE).
