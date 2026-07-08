@@ -102,12 +102,14 @@ export function createAgent(env = process.env) {
 
   return {
     model,
-    async generate({ contract, referenceSurface, currentSurface, intents, user }) {
+    async generate({ contract, referenceSurface, currentSurface, intents, user, framework }) {
+      const fw = framework === "react" || framework === "vanilla" ? framework : null;
       const prompt = [
         `## Capability contract (JSON)\n${JSON.stringify(contract, null, 2)}`,
         `## Vendor reference surface (source to remix)\n${referenceSurface}`,
         currentSurface ? `## Currently active surface\n${currentSurface}` : null,
         `## Intent spec for user "${user ?? "anonymous"}" (chronological - cumulative)\n${intents.map((s, i) => `${i + 1}. ${s}`).join("\n")}`,
+        fw ? `## Required framework\nBuild this surface with \`framework: ${fw}\` in the header - use ${fw === "react" ? "React (JSX in <script type=\"text/jsx\">, window.React/ReactDOM, the useCap hook)" : "plain DOM in a normal <script>, no framework"}.` : null,
         `Compile the surface that satisfies the full intent spec.`,
       ].filter(Boolean).join("\n\n");
 
