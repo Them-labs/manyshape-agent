@@ -7,7 +7,7 @@ You'd use this to build your own runtime or to generate surfaces in a batch/offl
 ## Install
 
 ```sh
-npm install github:Them-labs/manyshape-agent
+npm install @manyshape/agent
 ```
 
 Depends on [@manyshape/sdk](https://github.com/Them-labs/manyshape-sdk) for the gate primitives.

@@ -14,5 +14,16 @@
     "@manyshape/sdk": "0.1.0",
     "esbuild": "^0.24.0"
   },
-  "author": "Them Labs, Inc."
+  "author": "Them Labs, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Them-labs/manyshape-agent.git"
+  },
+  "homepage": "https://github.com/Them-labs/manyshape-agent#readme",
+  "bugs": {
+    "url": "https://github.com/Them-labs/manyshape-agent/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }
