@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/manyshape-logo.png" alt="Manyshape" width="340">
+</p>
+
 # @manyshape/agent
 
 **The interface agent, as a library.** Give it a capability contract, the vendor's reference surface, and a user's intent ("make my inbox a task board"), and it returns a ready-to-run surface — vanilla or React. It writes the code, transpiles any JSX, and runs the server-side half of the activation gate so what comes back is already safe to mount.
